@@ -55,14 +55,14 @@ content.js
 1. 打开 `chrome://extensions/`。
 2. 开启“开发者模式”。
 3. 点击“加载已解压的扩展程序”。
-4. 选择项目的 `dist/` 文件夹。
+4. 选择项目的 `dist/` 文件夹。（在release中附有dist文件夹的安装包可进行下载）
 
 ### Microsoft Edge
 
 1. 打开 `edge://extensions/`。
 2. 开启“开发人员模式”。
 3. 点击“加载解压缩的扩展”。
-4. 选择项目的 `dist/` 文件夹。
+4. 选择项目的 `dist/` 文件夹。（在release中附有dist文件夹的安装包可进行下载）
 
 加载后打开或刷新 BOSS 直聘页面，点击悬浮的“AI 求职助手”按钮。
 
